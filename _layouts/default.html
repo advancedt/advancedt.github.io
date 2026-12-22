@@ -19,6 +19,16 @@ layout: compress
 
     {{ content }}
 
+    <!-- Live Traffic Feed generates the d and c parameters together for this domain. -->
+    <a class="visitor-map" href="https://livetrafficfeed.com/live/advancedt.github.io"
+       target="_blank" rel="noopener" referrerpolicy="origin">
+      <img src="https://livetrafficfeed.com/static/clustr-maps/feed.png?d=advancedt.github.io&amp;c=04781e1e20b0a80e6a052b022583d0ff&amp;w=480&amp;land=ffffff&amp;sea=2d78ad&amp;wtc=ffffff&amp;dn=3acc3a&amp;do=ff5353"
+           width="480" height="258" referrerpolicy="origin" decoding="async"
+           alt="View the world map of visitors to this site on Live Traffic Feed"
+           onerror="this.hidden = true">
+      <span>View live visitor statistics</span>
+    </a>
+
     <div class="page__footer">
       <footer>
         {% include footer/custom.html %}
@@ -27,9 +37,6 @@ layout: compress
     </div>
 
     {% include scripts.html %}
-    <div id="clustrmaps-container">
-        <script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=EPaVNfTV1Jea4OyvexBClCzhnJLBsIixGcRcCxvHFgM&cl=ffffff&w=a"></script>
-    </div>
 
   </body>
 </html>

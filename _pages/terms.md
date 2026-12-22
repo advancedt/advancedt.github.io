@@ -1,7 +1,7 @@
 ---
 permalink: /terms/
 title: "Terms and Privacy Policy"
-modified: 2016-06-06
+modified: 2026-12-22
 ---
 
 {% include base_path %}
@@ -25,6 +25,10 @@ Like many other websites, this site uses log files to help learn about when, fro
 * Number of clicks
 
 All of this information is not linked to anything that is personally identifiable.
+
+### Visitor Map
+
+The visitor map loads an image from [Live Traffic Feed](https://livetrafficfeed.com/). The service receives your IP address and the site's origin, may set a cookie, and displays approximate visitor locations on a public map.
 
 ### Cookies and Web Beacons
 

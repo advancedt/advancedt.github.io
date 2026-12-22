@@ -10,7 +10,7 @@
 locale                   : "en-US"
 title                    : "Haoyong Liu's Homepage"
 title_separator          : "-"
-name                     : &name "Your Name"
+name                     : &name "Haoyong Liu"
 description              : &description "personal description"
 url                      : "https://advancedt.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -24,11 +24,11 @@ author:
   avatar           : "resume.jpg"
   name             : "Haoyong Liu"
   pronouns         : # example: "she/her"  
-  bio              : "YOLO"
-  location         : "Gainesville, Florida"
+  bio              : "Software Engineer @ Huawei"
+  location         : "Shanghai, China"
   # employer         : "Red Brick University"
   uri              : # URL
-  email            : "liuhaoyong@ufl.edu" 
+  email            : "hao0108cn@gmail.com"
 
   # Academic websites
   # arxiv            : # URL - Update with the correct link to your profile

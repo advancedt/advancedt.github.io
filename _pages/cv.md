@@ -10,18 +10,23 @@ redirect_from:
 
 Education
 ======
-* M.S. in Electrical and Computer Engineering, University of Florida, 2025 (expected)
-* B.S. in Computer Science, Hohai University, 2023
+* M.S. in Electrical and Computer Engineering, **University of Florida**, 2025
+* B.S. in Computer Science, **Hohai University**, 2023
 
 Work Experience
 ======
-* Xiaomi Technology Co., Ltd., Beijing, China
-  <br>
+**Huawei Technologies Co., Ltd.**, Shanghai, China<br>
+Software Engineer, Wireless Network R&D Department, ICT Business Group
+
+* Contributed to the development of AI operators for Huawei Ascend processors
+
+**Xiaomi Technology Co., Ltd.**, Beijing, China<br>
 Software Engineer Intern
-  * Developed Test Development Kit (TDK) using Python to create unified automation testing APIs across Android, HarmonyOS, and iOS platforms, supporting MiATP and MiCase testing frameworks
-  * Built comprehensive CI/CD pipelines and testing platforms that improved testing efficiency by 80% and expanded automation coverage across 60+ device models with 15+ testing scenarios
-  * Implemented performance monitoring tools using Python, TDK, and AirTest to track FPS, memory usage, and CPU performance metrics across multi-device environments
-  * Integrated GitLab CI/CD workflows for automated testing deployment, reducing manual testing overhead and enhancing code quality assurance processes
+
+* Developed Test Development Kit (TDK) using Python to create unified automation testing APIs across Android, HarmonyOS, and iOS platforms, supporting MiATP and MiCase testing frameworks
+* Built comprehensive CI/CD pipelines and testing platforms that improved testing efficiency by 80% and expanded automation coverage across 60+ device models with 15+ testing scenarios
+* Implemented performance monitoring tools using Python, TDK, and AirTest to track FPS, memory usage, and CPU performance metrics across multi-device environments
+* Integrated GitLab CI/CD workflows for automated testing deployment, reducing manual testing overhead and enhancing code quality assurance processes
 
 Project Experience
 =====
@@ -43,7 +48,7 @@ Project Experience
 
 Skills
 ======
-* **Programming Languages**: Go, Python, Java, JavaScript, HTML/CSS, SQL
+* **Programming Languages**: Go, Python, Rust, Java, JavaScript, HTML/CSS, SQL
 * **Frameworks**: Gin, Gorm, PyTorch, Scikit-learn, SpringMVC, Redis, AirTest
 * **DevOps Tools**: Kubernetes, Docker, Git, GitLab CI/CD
 * **Developer Tools**: GoLand, PyCharm, IntelliJ IDEA, Vim, Navicat, Android Studio, VS Code

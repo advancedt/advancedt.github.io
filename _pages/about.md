@@ -7,8 +7,8 @@ redirect_from:
   - /about.html
 ---
 
-I am a master's student from the Electrical and Computer Engineering Department at the University of Florida. I obtained my bachelor’s degree in Computer Science from Hohai University in 2023.
+I am a Software Engineer in the Wireless Network R&D Department of **Huawei**’s ICT Business Group, where I have contributed to operator development for Huawei Ascend AI processors. My primary interests lie in AI infrastructure and the application of Rust in embedded systems.
 
-I am passionate about backend development with Go and Python. My recent internship at Xiaomi Technology involved developing cross-platform testing automation solutions and CI/CD pipelines, improving testing efficiency by 80%. Through academic projects, I built KisFlow, a Go-based streaming computation framework, and Zinx, a lightweight TCP server framework with optimized connection management.
+Prior to joining **Huawei**, I earned my master’s degree in Electrical and Computer Engineering from the **University of Florida** and my bachelor’s degree in Computer Science from **Hohai University**. I also interned at **Xiaomi**, where I worked on cross-platform test automation and CI/CD pipelines.
 
-**I am actively seeking Software Development Engineer opportunities in the US, available for full-time positions starting September 2025.**
+**I am currently open to full-time opportunities in AI infrastructure.**
